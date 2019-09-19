@@ -1,3 +1,11 @@
-![](https://previews.dropbox.com/p/thumb/AAiZrOsWNlWDr8RamrFiesdaV3Hh-WzUUIjWLTuXQc7YdZIkqmQT_t4B2I4ZEFkL40gXsUg_rhz2Lg-WZPfThDZkn3dWJOv4HnZIqefsryYNbuyZmk9Iq4JrkVfAdCi5HVNHIqGbr61GWigLtPs3btrKaFAOk4kJyqrOaG079sVGfloxPNQ6p3RSzYCOkGUzI-9d-DDihU0sVljXwEAo4_dBuM7ZyZYJ9BnP0dGdSDLxOlS5dUpC4vogp0SngehvQX-YsFieY1e3Oy6ApvVvOe7dor9LniILFs16DJGRv7oW9keh6J03HWtXRnlUCaLUHe10o8FrvxfWYLLMutzxio1z/p.png?fv_content=true&size_mode=5)
-
-
+1. no paper stickers - no manual rewriting and adding to board - time saving
+1. actual board for all teams
+1. you can see at any time board of another team
+1. filter by epic, filter by story, show all boards, generate program board
+1. hide/show relations
+1. enabel/disable showing only final task for each story
+1. show where task could be moved, e.g task1 can be done in sprints 1-4, task 2 in sprint 5
+1. split sprints on first/second part
+1. auto-update remaining SPs for sprint
+1. drag and drop
+1. import/export to/from jira
